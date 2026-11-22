@@ -3,7 +3,7 @@
 # Para rodar no computador, nada muda: veja backend/README.md.
 [project]
 name = "casa-via-matris"
-version = "1.6.0"
+version = "1.7.0"
 requires-python = ">=3.12"
 dependencies = [
   "fastapi>=0.115",

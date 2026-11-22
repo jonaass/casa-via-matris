@@ -63,7 +63,7 @@ usados antes eram do protótipo. A primeira versão com acesso é a 1.0.0, corri
 
 ## Versão no ar
 
-- **https://casa-via-matris.vercel.app** (1.6.0, com servidor e banco): todos os aparelhos veem os mesmos dados.
+- **https://casa-via-matris.vercel.app** (1.7.0, com servidor e banco): todos os aparelhos veem os mesmos dados.
   O administrador libera o acesso das pessoas na página Acessos (desde a 1.6.1); o primeiro administrador é criado
   com `python -m backend.usuarios` (veja backend/README.md).
 - https://jonaass.github.io/casa-via-matris/ (sem servidor): cada aparelho tem as próprias contas e os próprios
